@@ -28,7 +28,7 @@
     <a class="back" href="../index.html#projects">← All projects</a>
     <p class="eyebrow">SARP · Society of Advanced Rocket Propulsion</p>
     <h1>Mechanical design of thrust chamber &amp; nozzle</h1>
-    <p class="lead">SARP is building a 5,400 N liquid rocket engine that the team intends to fly if hotfire succeeds. I owned the mechanical design of the thrust chamber&#x27;s retention and sealing hardware, and did the detailed mechanical design of the combustion chamber, nozzle and ignition system.</p>
+    <p class="lead">SARP is building a 5,400 N liquid rocket engine that the team intends to fly if hotfire succeeds. I owned the mechanical design of the thrust chamber’s retention and sealing hardware, and did the detailed mechanical design of the combustion chamber, nozzle and ignition system.</p>
     <div class="facts">
         <div><span>Role</span><span>Engine Development Member</span></div>
         <div><span>Dates</span><span>Sep 2026 – Present</span></div>
@@ -50,23 +50,28 @@
 
     <div>
       <h2>The problem</h2>
-      <p>The thrust chamber is where the propellants burn at up to 800 psi before the nozzle accelerates the exhaust out the back.</p>
-      <p>My task was figuring out how to easily remove our ablative chamber liner and nozzle while also ensuring that during fire the nozzle remained within the chamber.</p>
+      <p>The propellants burn in the thrust chamber at up to 800 psi before the nozzle accelerates the exhaust.</p>
+      <p>My task was to make the ablative chamber liner and nozzle easy to remove, while keeping the nozzle retained during firing.</p>
+    </div>
+
+    <div>
+      <h2>Removal and retention</h2>
+      <p class="todo">[Explain how the retaining ring and radial bolts let you remove the liner and nozzle, and how they hold the nozzle in place during firing.]</p>
     </div>
 
     <div>
       <h2>What I did</h2>
       <ul>
           <li>Designed the retention and ignition systems.</li>
-          <li>Designed the nozzle retaining ring to withstand 9,000 lbf at MEOP with a minimum factor of safety of 2.</li>
-          <li>Drew from AS5857A O-ring groove dimensions to size the O-ring glands.</li>
-          <li>Machined the retaining ring using manufacturing procedures and engineering drawings I drafted. .</li>
+          <li>Designed the nozzle retaining ring to carry 9,000 lbf at MEOP with a minimum factor of safety of 2.</li>
+          <li>Sized the O-ring glands using AS5857A groove dimensions.</li>
+          <li>Drafted the engineering drawings and manufacturing procedures, then machined the retaining ring.</li>
       </ul>
     </div>
 
     <div>
       <h2>Bolt factors of safety</h2>
-      <p>Bearing, tearout and net-section tension were held above a FOS of 2 on yield at MEOP at both ends. The lowest FOS in the chamber is bearing at the nozzle end, so that is where failure starts.</p>
+      <p>Bearing, tearout and net-section tension stay above a factor of safety of 2 at both ends. The lowest is bearing at the nozzle end, so that is where failure would start.</p>
       <table class="spec-table">
         <thead>
           <tr><th></th><th>Nozzle end (retaining ring)</th><th>Injector end</th></tr>
@@ -76,9 +81,16 @@
           <tr><td>Bearing</td><td class="low">2.42</td><td>2.64</td></tr>
           <tr><td>Tearout</td><td>2.92</td><td>3.02</td></tr>
           <tr><td>Net-section tension</td><td>5.71</td><td>4.29</td></tr>
+          <tr><td>Bolt shear (at 2× MEOP)</td><td>3.54</td><td>6.19</td></tr>
         </tbody>
       </table>
-      <p class="mono">Factor of safety on yield at MEOP. Isentropic relations from Sutton &amp; Biblarz, <em>Rocket Propulsion Elements</em>, 9th ed., Ch. 3.</p>
+      <p class="mono">Bearing, tearout and net-section tension are factors of safety on yield at MEOP. Bolt shear is calculated at 2× MEOP.</p>
+    </div>
+
+    <div>
+      <h2>Isentropic flow relations</h2>
+      <p class="todo">[Explain which isentropic relations you used, what you calculated with them and how the results fed into the design loads.]</p>
+      <p class="mono">Reference: Sutton &amp; Biblarz, <em>Rocket Propulsion Elements</em>, 9th ed., Ch. 3.</p>
     </div>
 
     <div class="gallery even">
@@ -88,18 +100,18 @@
       </figure>
       <figure>
         <img src="../images/RetainingRing.jpeg" alt="Finished machined aluminum retaining ring">
-        <figcaption>The body was machined down on a lathe, the radial holes were drilled on a 5-axis to ensure proper alignment to the thrust chamber jacket holes, and all holes were hand tapped</figcaption>
+        <figcaption>I turned the body on a lathe, drilled the radial holes on a 5-axis machine to align them with the chamber jacket holes, and hand tapped every hole.</figcaption>
       </figure>
     </div>
 
     <div>
       <h2>Results</h2>
-      <p>Proof-tested to 1,200 psi (1.5× MEOP) for 60 minutes: held.</p>
+      <p>The chamber held a 1,200 psi (1.5× MEOP) proof test for 60 minutes.</p>
     </div>
 
     <div>
       <h2>What I learned</h2>
-      <p>Design for manufacturing, Machining, Engineering Drawings, Bolt Sizing</p>
+      <p>Design for manufacturing, machining, engineering drawings and bolt sizing.</p>
     </div>
 
     <div class="next">
