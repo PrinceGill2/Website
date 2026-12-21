@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ablative combustion chamber &amp; nozzle — Prince Gill</title>
+<title>Mechanical design of thrust chamber &amp; nozzle — Prince Gill</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -27,8 +27,8 @@
   <div class="wrap">
     <a class="back" href="../index.html#projects">← All projects</a>
     <p class="eyebrow">SARP · Society of Advanced Rocket Propulsion</p>
-    <h1>Mechanical Design of thrust chamber &amp; nozzle</h1>
-    <p class="lead">I owned the mechanical design of the thrust chamber for SARP&#x27;s liquid rocket engine</p>
+    <h1>Mechanical design of thrust chamber &amp; nozzle</h1>
+    <p class="lead">SARP is building a 5,400 N liquid rocket engine that the team intends to fly if hotfire succeeds. I owned the mechanical design of the thrust chamber&#x27;s retention and sealing hardware, and did the detailed mechanical design of the combustion chamber, nozzle and ignition system.</p>
     <div class="facts">
         <div><span>Role</span><span>Engine Development Member</span></div>
         <div><span>Dates</span><span>Sep 2026 – Present</span></div>
@@ -41,38 +41,68 @@
 <main class="wrap">
   <div class="article">
 
-    <!-- ===== PHOTOS =====
-         Put image files in the /images folder, then uncomment and edit a block like this:
     <div class="gallery">
       <figure>
-        <img src="../images/combustion-chamber-1.jpg" alt="Describe the photo">
-        <figcaption>Caption goes here</figcaption>
+        <img src="../images/thrust-chamber-section.png" alt="Section view of the thrust chamber with arrows showing the pressure loads on the injector and nozzle">
+        <figcaption>Section view of the thrust chamber in SolidWorks, showing the chamber-pressure loads on the injector and nozzle that the radial bolts carry.</figcaption>
       </figure>
     </div>
-    ===== -->
 
     <div>
       <h2>The problem</h2>
-      <p class="todo">Figuring out how to easily remove our ablative chamber liner and nozzle while also ensuring that during fire the nozzle remained within the chamber</p>
+      <p>The thrust chamber is where the propellants burn at up to 800 psi before the nozzle accelerates the exhaust out the back.</p>
+      <p>Figuring out how to easily remove our ablative chamber liner and nozzle while also ensuring that during fire the nozzle remained within the chamber.</p>
     </div>
 
     <div>
       <h2>What I did</h2>
       <ul>
-          <li>Designed retention and ignition system.</li>
-          <li>Ensured thrust chamber would fail nozzle first</li>
-          <li>Machined retaining ring utilizing manufacturing procedures and engineering drawings I wrote</li>
+          <li>Designed the retention and ignition systems.</li>
+          <li>Chamber sizing and performance came from the rest of the team. I did the detailed mechanical design of the combustion chamber, nozzle and ignition system, choosing geometry that kept the hardware light and simple to machine.</li>
+          <li>Built a parametric load model in Python so that nozzle loads and bolt safety factors updated automatically every time the chamber design changed. It uses isentropic flow relations to find the pressure along the converging–diverging nozzle contour, then integrates that pressure to get the net axial load on the nozzle and on the face of the injector.</li>
+          <li>Designed the nozzle retaining ring to withstand 9,000 lbf at MEOP with a minimum factor of safety of 2.</li>
+          <li>Ensured the thrust chamber would fail nozzle first: if the nozzle end lets go, the chamber vents aft, the direction the engine already fires. If the injector end failed first, there would be no control over where the flame goes.</li>
+          <li>Drew from AS5857A O-ring groove dimensions to size the O-ring glands.</li>
+          <li>Machined the retaining ring using manufacturing procedures and engineering drawings I wrote. The body was machined down on a lathe, the radial holes were drilled on a 5-axis to ensure proper alignment to the thrust chamber jacket holes, and all holes were hand tapped.</li>
       </ul>
     </div>
 
     <div>
+      <h2>Bolt factors of safety</h2>
+      <p>Bearing, tearout and net-section tension were held above a FOS of 2 on yield at MEOP at both ends. The lowest FOS in the chamber is bearing at the nozzle end, so that is where failure starts.</p>
+      <table class="spec-table">
+        <thead>
+          <tr><th></th><th>Nozzle end (retaining ring)</th><th>Injector end</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Bolt count</td><td>14</td><td>16</td></tr>
+          <tr><td>Bearing</td><td class="low">2.42</td><td>2.64</td></tr>
+          <tr><td>Tearout</td><td>2.92</td><td>3.02</td></tr>
+          <tr><td>Net-section tension</td><td>5.71</td><td>4.29</td></tr>
+        </tbody>
+      </table>
+      <p class="mono">Factor of safety on yield at MEOP. Isentropic relations from Sutton &amp; Biblarz, <em>Rocket Propulsion Elements</em>, 9th ed., Ch. 3.</p>
+    </div>
+
+    <div class="gallery even">
+      <figure>
+        <img src="../images/retaining-ring-cad.png" alt="Retaining ring CAD model">
+        <figcaption>Retaining ring in SolidWorks.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/retaining-ring.jpg" alt="Finished machined aluminum retaining ring">
+        <figcaption>Finished retaining ring.</figcaption>
+      </figure>
+    </div>
+
+    <div>
       <h2>Results</h2>
-      <p class="todo"> Hydrostatic test pending, assembly shows components fit without interference</p>
+      <p>Proof-tested to 1,200 psi (1.5× MEOP) for 60 minutes: held. The assembly fits together without interference.</p>
     </div>
 
     <div>
       <h2>What I learned</h2>
-      <p class="todo">Design for manufacturing, machining, lug analysis</p>
+      <p>Design for manufacturing, machining, lug analysis</p>
     </div>
 
     <div class="next">
