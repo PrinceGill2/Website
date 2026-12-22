@@ -89,27 +89,14 @@
 
     <div>
       <h2>Load calculation</h2>
-      <!-- TYPE HERE (before the equations) -->
-      <p></p>
+      <p>Pressure changes along the converging and diverging sections of the nozzle. Isentropic flow relations give the pressure at each point from the local area ratio.</p>
       <p>(1) Area–Mach relation</p>
       <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><mfrac><mi>A</mi><msup><mi>A</mi><mo>*</mo></msup></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>M</mi></mfrac><msup><mrow><mo>[</mo><mfrac><mn>2</mn><mrow><mi>γ</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac><msup><mi>M</mi><mn>2</mn></msup><mo>)</mo></mrow><mo>]</mo></mrow><mfrac><mrow><mi>γ</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>γ</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac></msup></math></div>
       <p>(2) Static-to-chamber pressure</p>
       <div style="background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:19px;margin:8px 0 16px"><math display="block"><mfrac><mi>p</mi><msub><mi>p</mi><mn>0</mn></msub></mfrac><mo>=</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac><msup><mi>M</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mo>−</mo><mfrac><mi>γ</mi><mrow><mi>γ</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></msup></math></div>
       <p><em>A*</em>: throat area; <em>p</em><sub>0</sub>: chamber (stagnation) pressure; γ: ratio of specific heats.</p>
-      <!-- TYPE HERE (after the equations) -->
-      <p></p>
+      <p>Equation 1 gives the Mach number at each station from the local area ratio, and Equation 2 converts that Mach number to static pressure. I integrated this pressure over the nozzle's axial projected area to get the net axial load at MEOP, then used the same method on the injector face.</p>
       <p class="mono">Reference: Sutton &amp; Biblarz, <em>Rocket Propulsion Elements</em>, 9th ed., Ch. 3.</p>
-    </div>
-
-    <div>
-      <h2>Calculating the nozzle and injector loads</h2>
-      <ul>
-          <li>Used equation 1 to find the Mach number at each station along the nozzle contour from its local area ratio.</li>
-          <li>Used equation 2 to turn each Mach number into a static pressure at that station.</li>
-          <li>Integrated that pressure over the nozzle to get the net axial load pushing the nozzle out of the chamber.</li>
-          <li>Used that load to size the retaining ring and bolts at the nozzle end.</li>
-          <li>Ran a similar calculation for the force on the face of the injector, which sized the bolts at the injector end.</li>
-      </ul>
     </div>
 
     <div class="gallery even">
